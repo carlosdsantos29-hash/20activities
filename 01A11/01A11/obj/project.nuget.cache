@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "k9FnLV8cR+0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\viana\\source\\repos\\20activities\\02\\02\\11PRIMEIRAS.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\viana\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.12\\microsoft.windowsdesktop.app.ref.9.0.12.nupkg.sha512",
+    "C:\\Users\\viana\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.12\\microsoft.netcore.app.ref.9.0.12.nupkg.sha512",
+    "C:\\Users\\viana\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.12\\microsoft.aspnetcore.app.ref.9.0.12.nupkg.sha512",
+    "C:\\Users\\viana\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\9.0.12\\microsoft.netcore.app.host.win-x64.9.0.12.nupkg.sha512"
+  ],
+  "logs": []
+}

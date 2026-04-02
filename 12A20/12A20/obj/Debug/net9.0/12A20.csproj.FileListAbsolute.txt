@@ -1,0 +1,14 @@
+C:\Users\viana\source\repos\20activities\12A20\12A20\bin\Debug\net9.0\12A20.exe
+C:\Users\viana\source\repos\20activities\12A20\12A20\bin\Debug\net9.0\12A20.deps.json
+C:\Users\viana\source\repos\20activities\12A20\12A20\bin\Debug\net9.0\12A20.runtimeconfig.json
+C:\Users\viana\source\repos\20activities\12A20\12A20\bin\Debug\net9.0\12A20.dll
+C:\Users\viana\source\repos\20activities\12A20\12A20\bin\Debug\net9.0\12A20.pdb
+C:\Users\viana\source\repos\20activities\12A20\12A20\obj\Debug\net9.0\12A20.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viana\source\repos\20activities\12A20\12A20\obj\Debug\net9.0\12A20.AssemblyInfoInputs.cache
+C:\Users\viana\source\repos\20activities\12A20\12A20\obj\Debug\net9.0\12A20.AssemblyInfo.cs
+C:\Users\viana\source\repos\20activities\12A20\12A20\obj\Debug\net9.0\12A20.csproj.CoreCompileInputs.cache
+C:\Users\viana\source\repos\20activities\12A20\12A20\obj\Debug\net9.0\12A20.dll
+C:\Users\viana\source\repos\20activities\12A20\12A20\obj\Debug\net9.0\refint\12A20.dll
+C:\Users\viana\source\repos\20activities\12A20\12A20\obj\Debug\net9.0\12A20.pdb
+C:\Users\viana\source\repos\20activities\12A20\12A20\obj\Debug\net9.0\12A20.genruntimeconfig.cache
+C:\Users\viana\source\repos\20activities\12A20\12A20\obj\Debug\net9.0\ref\12A20.dll
